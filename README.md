@@ -2,6 +2,8 @@
 
 A  habit tracker with daily/weekly habits, 7-day history, streak tracking, and persistent storage via json-server.
 
+![HabitFlow screenshot](./screenshot.png)
+
 ## Stack
 
 | Tool | Version | Purpose |
