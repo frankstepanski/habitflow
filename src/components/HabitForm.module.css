@@ -1,0 +1,77 @@
+.formSection {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.4rem;
+}
+
+.sectionTitle {
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+.habitForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.fieldGroup label {
+  font-size: 0.8rem;
+  color: var(--text-soft);
+  font-weight: 500;
+}
+
+.textInput,
+.selectInput {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.7rem 0.9rem;
+  color: var(--text);
+  font-size: 0.95rem;
+  width: 100%;
+  transition: border-color 0.2s;
+}
+
+.textInput:focus,
+.selectInput:focus {
+  border-color: var(--accent);
+}
+
+.textInput::placeholder {
+  color: var(--muted);
+}
+
+.selectInput {
+  cursor: pointer;
+}
+
+.addBtn {
+  background: var(--accent);
+  color: #fff;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 0.72rem 1.3rem;
+  border-radius: var(--radius);
+  align-self: flex-start;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.addBtn:hover  { background: var(--accent-dim); }
+.addBtn:active { transform: scale(0.97); }
+
+.formError {
+  color: var(--red);
+  font-size: 0.83rem;
+}

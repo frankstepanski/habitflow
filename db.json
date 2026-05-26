@@ -1,0 +1,20 @@
+{
+  "habits": [
+    {
+      "name": "exercise",
+      "frequency": "daily",
+      "completedDates": [
+        "2026-05-25"
+      ],
+      "createdAt": "2026-05-25",
+      "id": "JQxbjvfGtrk"
+    },
+    {
+      "name": "goto gym",
+      "frequency": "weekly",
+      "completedDates": [],
+      "createdAt": "2026-05-25",
+      "id": "lF6iykcXH4Q"
+    }
+  ]
+}

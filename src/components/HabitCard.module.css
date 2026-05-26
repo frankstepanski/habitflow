@@ -1,0 +1,169 @@
+.habitCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.habitCard:hover {
+  border-color: var(--border-dark);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.cardDone {
+  border-left: 3px solid var(--green);
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.8rem;
+}
+
+.cardLeft {
+  flex: 1;
+  min-width: 0;
+}
+
+.habitName {
+  font-family: var(--font-head);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.3rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.freqBadge {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  padding: 0.12rem 0.48rem;
+  border-radius: 100px;
+}
+
+.freqDaily  { background: #eaedfd; color: var(--accent); }
+.freqWeekly { background: var(--green-light); color: var(--green); }
+
+.statusBadge {
+  font-size: 0.72rem;
+  padding: 0.12rem 0.5rem;
+  border-radius: 100px;
+}
+
+.statusDone    { background: var(--green-light); color: var(--green); }
+.statusPending { background: var(--surface2); color: var(--muted); }
+
+.deleteBtn {
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.82rem;
+  padding: 0.28rem 0.42rem;
+  border-radius: var(--radius);
+  flex-shrink: 0;
+  transition: color 0.2s, background 0.2s;
+}
+
+.deleteBtn:hover {
+  color: var(--red);
+  background: var(--red-light);
+}
+
+/* 7-day history row */
+.historyRow {
+  display: flex;
+  justify-content: space-between;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.6rem 0.7rem;
+}
+
+.dayColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.22rem;
+  flex: 1;
+}
+
+.dot {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.dotDone    { background: var(--green); color: #fff; }
+.dotMissed  { background: var(--red-dim); color: var(--red); }
+.dotPending { background: #fff; color: var(--muted); border: 1px dashed var(--border-dark); }
+.dotEmpty   { background: transparent; color: var(--border); }
+
+.dayLabel {
+  font-size: 0.6rem;
+  color: var(--muted);
+  letter-spacing: 0.2px;
+}
+
+/* Bottom row */
+.cardBottom {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.streakInfo,
+.totalInfo {
+  font-size: 0.77rem;
+  color: var(--text-soft);
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  padding: 0.18rem 0.55rem;
+  border-radius: 100px;
+}
+
+.completeBtn {
+  margin-left: auto;
+  background: var(--accent);
+  color: #fff;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 0.83rem;
+  padding: 0.48rem 0.95rem;
+  border-radius: var(--radius);
+  transition: background 0.2s, transform 0.1s;
+}
+
+.completeBtn:hover:not(:disabled)  { background: var(--accent-dim); }
+.completeBtn:active:not(:disabled) { transform: scale(0.96); }
+
+.btnDone {
+  background: var(--green-light);
+  color: var(--green);
+  border: 1px solid var(--green-dim);
+  cursor: not-allowed;
+}
+
+@media (max-width: 500px) {
+  .dot      { width: 22px; height: 22px; font-size: 0.58rem; }
+  .dayLabel { font-size: 0.54rem; }
+}

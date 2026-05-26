@@ -1,0 +1,57 @@
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+
+.app-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+.header-inner { max-width: 720px; margin: 0 auto; }
+
+.logo {
+  display: flex; align-items: center; justify-content: center;
+  gap: 0.55rem; margin-bottom: 0.3rem;
+}
+.logo-mark {
+  font-size: 1.4rem; color: var(--accent);
+  animation: spin 10s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.logo h1 {
+  font-family: var(--font-head);
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  font-weight: 800; letter-spacing: -0.5px; color: var(--text);
+}
+.tagline { color: var(--muted); font-size: 0.92rem; }
+.today-label {
+  margin-top: 0.3rem; font-size: 0.78rem;
+  color: var(--accent); font-weight: 500; letter-spacing: 0.4px;
+}
+
+.app-main {
+  flex: 1; max-width: 760px; width: 100%;
+  margin: 0 auto; padding: 2rem 1.25rem;
+  display: flex; flex-direction: column; gap: 1.5rem;
+}
+
+.error-banner {
+  background: var(--red-light); border: 1px solid var(--red-dim);
+  color: var(--red); border-radius: var(--radius);
+  padding: 0.8rem 1rem;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 0.87rem;
+}
+.dismiss { background: none; color: var(--red); font-size: 1rem; padding: 0 0.3rem; }
+.loading { text-align: center; color: var(--muted); padding: 3rem; }
+
+.app-footer {
+  text-align: center; padding: 1.4rem;
+  color: var(--muted); font-size: 0.78rem;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+@media (max-width: 480px) {
+  .app-main { padding: 1.2rem 0.9rem; gap: 1.2rem; }
+}
